@@ -1,1 +1,1 @@
-To Open a Project Double click in above Directory.
+Open Project to view Stuff.
